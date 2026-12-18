@@ -1,17 +1,46 @@
+# IMPORTANT: Never commit service account keys or credentials
+*.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.*.local
+
+# API Keys and secrets
+secrets.js
+config.js
+credentials/
+secrets/
+
+# Google Cloud credentials
+*-service-account.json
+*-credentials.json
+gcp-key.json
+google-credentials.json
+
 # Downloaded files and dependencies
 *.download
 
 # System files
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Logs
 *.log
 *.logs
+error_log
+access_log
 
 # Temporary files
 *.tmp
 *.temp
+*.bak
 
 # Cache files
 *.cache
@@ -24,3 +53,8 @@ Thumbs.db
 
 # OS generated files
 *~
+
+# Node modules (if using any JS)
+node_modules/
+npm-debug.log
+yarn-error.log
